@@ -1,0 +1,12 @@
+# Mechanisms module text. Read under the project's assets/strings/en.txt: a project line with the same key wins.
+# A key can have a name of its own: mechanisms.key_2 = the red key
+@format strings 1
+mechanisms.use = Use
+mechanisms.open = Open
+mechanisms.close = Close
+mechanisms.unlock = Unlock
+mechanisms.locked = Locked
+mechanisms.key = key {number}
+mechanisms.needs_key = Needs {key}
+mechanisms.needs_more = Needs {count} more
+mechanisms.needs_people = Needs {count} more on it

@@ -1,0 +1,12 @@
+# Mechanisms module text (Korean). Read under the project's assets/strings/ko.txt: a project line with the same key wins.
+# A key can have a name of its own: mechanisms.key_2 = 빨간 열쇠
+@format strings 1
+mechanisms.use = 사용
+mechanisms.open = 열기
+mechanisms.close = 닫기
+mechanisms.unlock = 잠금 풀기
+mechanisms.locked = 잠겨 있음
+mechanisms.key = {number}번 열쇠
+mechanisms.needs_key = {key} 필요
+mechanisms.needs_more = {count}개 더 필요
+mechanisms.needs_people = {count}명 더 필요

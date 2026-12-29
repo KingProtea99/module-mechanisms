@@ -1,0 +1,49 @@
+# MealKit UI (hand-written): what the thing in front of the player does or needs, below the middle of the screen (mechanisms module).
+#   use prompt modules/mechanisms/ui/prompt.ui
+# View model: mechanisms::PromptVm (modules/mechanisms/view/MechanismsView.h). Text: modules/mechanisms/strings (a project line with the same key wins).
+@format ui 1
+board mechanism_prompt 1920 1080
+  frame place
+    pos 560 760
+    size 800 64
+    constraints center bottom
+    visible open
+    layout row
+    justify center
+    align center
+    frame prompt
+      size hug 60
+      layout row
+      align center
+      gap 14
+      padding 10 22
+      fill #000000C8
+      radius 12
+      frame cap
+        size hug 40
+        layout row
+        align center
+        padding 0 13
+        visible usable
+        fill #FFFFFF
+        radius 7
+        text button
+          content {button}
+          fontSize 24
+          color #1A1D22
+        end
+      end
+      frame lock
+        size 12 12
+        visible !usable
+        fill #FFB04D
+        radius 6
+      end
+      text label
+        content {text}
+        fontSize 26
+        color #FFFFFF
+      end
+    end
+  end
+end

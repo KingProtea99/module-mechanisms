@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name mechanisms
+version 0.1.0
+engine 0.9.74
+title Mechanisms
+summary Levers, buttons, pressure plates, keys and doors that work together
+category world
+features Levers, buttons and pressure plates | Doors that wait for several switches | Switches in the right order | Keys for a player or the whole team | Automatic doors that never close on you
+summary.ko 레버, 버튼, 발판, 열쇠와 문을 이어 만드는 퍼즐
+features.ko 레버, 버튼, 발판 | 스위치 여러 개로 열리는 문 | 순서대로 눌러야 하는 스위치 | 개인 열쇠와 팀 공용 열쇠 | 사람이 있으면 닫히지 않는 자동문
+tags puzzle door lever key switch button level
+icon map
+requires
+with objects

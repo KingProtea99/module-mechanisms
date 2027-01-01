@@ -1,0 +1,10 @@
+@format strings 1
+mechanisms.use = 使用
+mechanisms.open = 開啟
+mechanisms.close = 關閉
+mechanisms.unlock = 解鎖
+mechanisms.locked = 已上鎖
+mechanisms.key = {number} 號鑰匙
+mechanisms.needs_key = 需要{key}
+mechanisms.needs_more = 還需要 {count} 個
+mechanisms.needs_people = 還需要 {count} 人

@@ -1,0 +1,10 @@
+@format strings 1
+mechanisms.use = Usar
+mechanisms.open = Abrir
+mechanisms.close = Fechar
+mechanisms.unlock = Destrancar
+mechanisms.locked = Trancado
+mechanisms.key = chave {number}
+mechanisms.needs_key = Requer: {key}
+mechanisms.needs_more = Faltam: {count}
+mechanisms.needs_people = Faltam em cima: {count}

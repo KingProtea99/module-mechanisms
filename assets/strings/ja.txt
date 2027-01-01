@@ -1,0 +1,10 @@
+@format strings 1
+mechanisms.use = 使う
+mechanisms.open = 開ける
+mechanisms.close = 閉める
+mechanisms.unlock = 解錠
+mechanisms.locked = 施錠中
+mechanisms.key = 鍵{number}
+mechanisms.needs_key = {key}が必要
+mechanisms.needs_more = あと{count}個必要
+mechanisms.needs_people = 乗る人があと{count}人必要

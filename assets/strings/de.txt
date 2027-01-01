@@ -1,0 +1,10 @@
+@format strings 1
+mechanisms.use = Benutzen
+mechanisms.open = Öffnen
+mechanisms.close = Schließen
+mechanisms.unlock = Aufschließen
+mechanisms.locked = Verschlossen
+mechanisms.key = Schlüssel {number}
+mechanisms.needs_key = Benötigt {key}
+mechanisms.needs_more = Noch {count} nötig
+mechanisms.needs_people = Noch {count} Personen darauf nötig

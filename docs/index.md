@@ -348,4 +348,5 @@ Put `use prompt modules/mechanisms/ui/prompt.ui` in your HUD, or copy the file t
 
 ## Version history
 
+- 0.1.1: the game text in Japanese, Chinese (Simplified and Traditional), Spanish, French, German and Brazilian Portuguese (machine translated)
 - 0.1.0: first version
